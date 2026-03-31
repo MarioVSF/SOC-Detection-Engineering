@@ -1,0 +1,3 @@
+SecurityEvent 
+| where EventID == 4688 
+| where (NewProcessName endswith @'\SystemSettingsAdminFlows.exe' and CommandLine contains @'SystemSettingsAdminFlows.exe' and CommandLine contains @'Defender')

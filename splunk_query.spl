@@ -1,0 +1,1 @@
+index=* source="WinEventLog:Security" AND EventCode=4688 AND (NewProcessName="*\\SystemSettingsAdminFlows.exe" AND (CommandLine="*SystemSettingsAdminFlows.exe*") AND (CommandLine="*Defender*"))
